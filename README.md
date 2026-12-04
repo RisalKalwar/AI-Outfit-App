@@ -53,51 +53,23 @@ It works in any modern browser, but it is designed for phones.
 
 ## 🧭 A tour of the app
 
-The **Studio** screen shows your outfit as three cards: top, bottom and footwear. Tap a card or its arrows to try the next piece, lock a card to keep it, and tap **Generate Outfit** to reshuffle the rest. A harmony gauge, a short styling note and your color swatches sit below. Switch between three looks at the top: **Prism Glass**, **Kinetic Mono + Pop** and **Velvet Noir**. The **0.5X** button slows every animation down so you can watch it.
+A calm dark design with three tabs at the bottom: **Today**, **Wardrobe** and **Outfits**. Settings is the slider button at the top right.
 
-
-### 👔 Outfits
-Your daily answer. Pick the occasion (**Casual, Office, Wedding, Eid**) and FitCheck shows your best matches first.
-
-- A large **Today's pick** card with a **Show another** button, then a clean list of more matches
-- By default only outfits rated **7 or higher** are shown. Flip **Show outfits below 7** to see the rest
-- **With jacket** adds the best matching jacket to each outfit
-- **♥ Saved** keeps your favorite outfits in one place
-- Filter by one piece to see only outfits that include it
-- Tap any outfit for **large photos**, the rating ring, **shoe colors** (formal shoes, sneakers, sandals/slides), the best jacket, and an optional AI review
-
-### 🎨 Studio
-Pick any piece of clothing from the photo strip and swipe through everything that goes with it, ranked. Picking a jacket shows the outfits it suits best.
+### ☀️ Today
+- A greeting and an occasion button (**Casual, Office, Wedding, Eid**)
+- A swipeable carousel of your best outfits. The centered card is sharp and the neighbors sit back
+- **Suggest New Outfit** jumps to another great match
+- Tap a card to open the outfit sheet: your top, bottom, shoe colors and an optional jacket. Tap **Swap** on any piece to try the next one, then **Save Look**
 
 ### 🧺 Wardrobe
-Your digital closet, split into **Shirts**, **Pants** and **Jackets**.
+- Filter by **All, Tops, Bottoms, Outerwear**
+- A clean three-column grid of your photos
+- Tap any piece to see **everything that goes well with it**, ranked with a score. Tap a match to open that outfit
+- **Add Item** lets you add photos, take a photo, or add by color. **Select** deletes or moves pieces to laundry in bulk
+- Edit a piece to fix its color (tap the garment in the photo), type, pattern, or laundry status
 
-| Section | Types |
-|---|---|
-| Shirts | T-shirt, Polo, Button-up |
-| Pants | Jeans, Trousers, Chinos, Cargo, Joggers, Shorts |
-| Jackets | Blazer, Leather, Bomber, Hoodie, Denim jacket, Puffer, Coat |
-
-- Add **many photos at once**. They appear instantly while the AI scans in the background
-- **Tap the garment** in the photo to pick its exact color
-- Support for **two-color pieces** (striped, checked, color-blocked)
-- A **duplicate warning** if a new photo looks like one you already added
-- Optional **Remove backgrounds (beta)** in Settings puts each piece on a clean tile. It is off by default because it can fail on busy backgrounds. Originals are kept so you can restore them
-- **Jeans washes** (light, mid, dark) and **shirt patterns** (solid, striped, checked, printed) that the rating treats differently
-- **Add by color** to add a piece in seconds with no photo, and a **demo wardrobe** to try the app instantly
-- **Take photos** mode with a quick photo-tips sheet and a "Next photo" button for adding many pieces fast
-- The AI **sorts each photo** into shirts, pants or jackets for you
-- An **In laundry** switch hides a piece from outfits until you switch it back
-- **Select** several pieces to delete or send to laundry together, and **Undo** after deleting
-- Small saved thumbnails keep long lists fast
-
-### 🛍️ Shop
-Not sure what to buy next? FitCheck tests common colors against your wardrobe and shows the **top 4 shirt colors and top 4 pants colors** that would unlock the most new outfits rated 7+. A **Packing list** picks the smallest set of pieces that makes the most great outfits for a 3, 5, 7 or 10 day trip. It also has a **Test any two colors** tool, so you can check a combination before you buy anything.
-
-### ⚙️ Settings
-Skin tone and season preferences, AI provider, animation preference, **backup and restore**, a replay of the welcome tour, and reset.
-
----
+### 👔 Outfits
+- **Saved** looks, **All matches** rated 7 or higher, and **To buy**, which shows the best colors to shop for, a packing list and a color tester
 
 ## 🤖 Turn on AI scanning (optional, free)
 
